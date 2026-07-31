@@ -13,7 +13,7 @@
 </div>
 <img src="./hd-about.svg" width="620" alt="about"/>
 
-Offensive security engineer in the making — I spend my days breaking things on purpose. Bug bounty hunting and CTFs by night, security research and tooling in between Currently sharpening my edge in web exploitation and automation.
+Offensive security engineer in the making — I spend my days breaking things on purpose. Bug bounty hunting and CTFs by night, security research and tooling in between. Currently sharpening my edge in web exploitation and automation.
 
 **Actively looking for full-time Offensive Security / Penetration Testing roles** in Chennai, Bengaluru, or remote — let's talk.
 
