@@ -1,15 +1,21 @@
 
+<img src="./intro.svg" width="620" alt="hi, i'm aashif — security researcher"/>
 
+<div align="center">
+  <img src="./stats.svg" width="620" alt="Contributions in the last year"/>
+  
+  [linkedin](https://linkedin.com/in/aashifm) &nbsp;·&nbsp;
+  [portfolio](https://aashifm.netlify.app)
+</div>
+
+
+
+</div>
 <img src="./hd-about.svg" width="620" alt="about"/>
 
 Offensive security engineer in the making — I spend my days breaking things on purpose. Bug bounty hunting and CTFs by night, security research and tooling in between Currently sharpening my edge in web exploitation and automation.
 
 **Actively looking for full-time Offensive Security / Penetration Testing roles** in Chennai, Bengaluru, or remote — let's talk.
-
-
-<div align="center">
-  <img src="./stats.svg" width="620" alt="Contributions in the last year"/>
-</div>
 
 <img src="./hd-projects.svg" width="620" alt="projects"/>
 
@@ -28,16 +34,13 @@ auth bypass, and bug bounty methodology.
 
 <samp>python &nbsp; go &nbsp; javascript &nbsp; bash &nbsp; node.js &nbsp; express.js &nbsp; rest apis</samp>
 
-**Toolbelt:** <samp>linux &nbsp; burp suite &nbsp; wireshark &nbsp; nmap &nbsp; git &nbsp; docker</samp>
+<samp>linux &nbsp; burp suite &nbsp; wireshark &nbsp; nmap &nbsp; git &nbsp; docker</samp>
 
 <img src="./hd-stats.svg" width="620" alt="stats"/>
 
 <div align="center">
-
-<img src="./langs.svg" width="620" alt="Top languages by bytes and by repo"/>
-
-<img src="./year.svg" width="620" alt="The last year, one character per day"/>
-
+  <img src="./langs.svg" width="620" alt="Top languages by bytes and by repo"/>
+  <img src="./year.svg" width="620" alt="The last year, one character per day"/>
 </div>
 
-*Open to full-time opportunities — feel free to reach out!*
+> *Open to full-time opportunities — feel free to reach out!*
