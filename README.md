@@ -1,24 +1,40 @@
+
+
+<img src="./hd-about.svg" width="620" alt="about"/>
+
+Offensive security engineer in the making — I spend my days breaking things on purpose. Bug bounty hunting and CTFs by night, security research and tooling in between Currently sharpening my edge in web exploitation and automation.
+
+**Actively looking for full-time Offensive Security / Penetration Testing roles** in Chennai, Bengaluru, or remote — let's talk.
+
+
 <div align="center">
   <img src="./stats.svg" width="620" alt="Contributions in the last year"/>
 </div>
 
-> *"Security is a Myth"* — actively hunting bugs and building offensive security skills · targeting **Security Engineer / Penetration Tester** roles in Chennai & Bengaluru.
->
-> - [x] [`Red-Inject`](https://github.com/aashifm1/Red-Inject) — Lightweight web vuln scanner for XSS & SQLi detection · Python
-> - [x] [`Hack4Shell`](https://hack4shell-ctf.vercel.app) - Hacker's playground · Interactive CTF Platform with hands-on cybersecurity challenges, secure flag validation, and leaderboards · Express.js · Node.js.
-> - [x] [`WordPress-BugBounty`](https://github.com/aashifm1/WordPress-BugBounty) — Practical security research guide for wordpress attack surfaces · plugin/theme enum · auth bypass · bug bounty methodology
+<img src="./hd-projects.svg" width="620" alt="projects"/>
 
-**Tech Stack:** `Python` `Go` `JavaScript` `Bash` `Node.js` `Express.js` `REST APIs`
+**[Red-Inject](https://github.com/aashifm1/Red-Inject)** &nbsp;·&nbsp; <samp>python</samp><br>
+Lightweight web vulnerability scanner for XSS & SQLi detection.
 
-**Tools I work with:** `Linux` `Burp Suite` `Wireshark` `Nmap` `Git` `Docker`
+**[Hack4Shell](https://hack4shell-ctf.vercel.app)** &nbsp;·&nbsp; <samp>node.js, express</samp><br>
+A hacker's playground — interactive CTF platform with hands-on challenges,
+secure flag validation, and leaderboards.
+
+**[WordPress-BugBounty](https://github.com/aashifm1/WordPress-BugBounty)** &nbsp;·&nbsp; <samp>research</samp><br>
+Practical attack-surface research for WordPress: plugin/theme enumeration,
+auth bypass, and bug bounty methodology.
+
+<img src="./hd-stack.svg" width="620" alt="stack"/>
+
+<samp>python &nbsp; go &nbsp; javascript &nbsp; bash &nbsp; node.js &nbsp; express.js &nbsp; rest apis</samp>
+
+**Toolbelt:** <samp>linux &nbsp; burp suite &nbsp; wireshark &nbsp; nmap &nbsp; git &nbsp; docker</samp>
+
+<img src="./hd-stats.svg" width="620" alt="stats"/>
 
 <div align="center">
 
-<img src="./hd-languages.svg" width="620" alt="languages"/>
-
 <img src="./langs.svg" width="620" alt="Top languages by bytes and by repo"/>
-
-<img src="./hd-activity.svg" width="620" alt="activity"/>
 
 <img src="./year.svg" width="620" alt="The last year, one character per day"/>
 
