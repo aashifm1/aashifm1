@@ -1,7 +1,7 @@
 
-<img src="./intro.svg" width="620" alt="hi, i'm aashif — security researcher"/>
 
 <div align="center">
+  <img src="./intro.svg" width="620" alt="hi, i'm aashif — security researcher"/><br>
   <img src="./stats.svg" width="620" alt="Contributions in the last year"/>
   
   [linkedin](https://linkedin.com/in/aashifm) &nbsp;·&nbsp;
