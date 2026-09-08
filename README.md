@@ -5,7 +5,7 @@
   <img src="./stats.svg" width="620" alt="Contributions in the last year"/>
   
   [linkedin](https://linkedin.com/in/aashifm) &nbsp;·&nbsp;
-  [portfolio](https://aashifm.netlify.app)
+  [portfolio](https://aashifm.onrender.com)
 </div>
 
 
@@ -32,9 +32,9 @@ auth bypass, and bug bounty methodology.
 
 <img src="./hd-stack.svg" width="620" alt="stack"/>
 
-<samp>python &nbsp; go &nbsp; javascript &nbsp; bash &nbsp; node.js &nbsp; express.js &nbsp; rest apis</samp>
+<samp>Python &nbsp; Go &nbsp; Javascript &nbsp; Bash &nbsp; Node.js &nbsp; Express.js &nbsp; Rest APIs</samp>
 
-<samp>linux &nbsp; burp suite &nbsp; wireshark &nbsp; nmap &nbsp; git &nbsp; docker</samp>
+<samp>Linux &nbsp; Burp Suite &nbsp; Wireshark &nbsp; Nmap &nbsp; Git &nbsp; Docker</samp>
 
 <img src="./hd-stats.svg" width="620" alt="stats"/>
 
