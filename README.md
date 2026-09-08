@@ -36,11 +36,3 @@ auth bypass, and bug bounty methodology.
 
 <samp>Linux &nbsp; Burp Suite &nbsp; Wireshark &nbsp; Nmap &nbsp; Git &nbsp; Docker</samp>
 
-<img src="./hd-stats.svg" width="620" alt="stats"/>
-
-<div align="center">
-  <img src="./langs.svg" width="620" alt="Top languages by bytes and by repo"/>
-  <img src="./year.svg" width="620" alt="The last year, one character per day"/>
-</div>
-
-> *Open to full-time opportunities — feel free to reach out!*
